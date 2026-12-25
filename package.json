@@ -14,7 +14,7 @@
   "dependencies": {
     "@anthropic-ai/sdk": "latest",
     "@google/genai": "latest",
-    "adm-zip": "^0.5.18",
+    "adm-zip": "0.6.0",
     "openai": "latest",
     "pdf-parse": "^2.4.5"
   },
